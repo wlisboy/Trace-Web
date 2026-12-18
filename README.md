@@ -26,7 +26,7 @@ Kotlin / Jetpack Compose + Miuix / Material 3 界面
 
 <img src="https://images.580609.ccwu.cc/file/Trace-Web/1797605297226_Pictures_2026-12-18_22-36-23_spliced.webp" alt="Pictures_2026-12-18_22-36-23_spliced.webp" width=100% />
 
-<img src="https://images.580609.ccwu.cc/file/Trace-Web/1797605299315_Pictures_2026-12-18_22-46-33_spliced.webp" alt="Pictures_2026-12-18_22-46-33_spliced.webp" width=100% />
+<img src="https://images.580609.ccwu.cc/file/Trace-Web/1797606874630_Pictures_2026-12-18_23-12-22_spliced.webp" alt="Pictures_2026-12-18_23-12-22_spliced.webp" width=100% />
 
 - **适配**：最低 **Android 8.0**
 
